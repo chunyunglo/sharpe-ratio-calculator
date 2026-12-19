@@ -1,0 +1,58 @@
+{
+  "title": "Sharpe Ratio Calculator (Drawdown, Sortino, Kelly)",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "series": {
+      "title": "Returns or prices",
+      "type": "array",
+      "editor": "json",
+      "description": "List of numbers (max 100000), or a comma/space separated string. Interpreted per 'seriesType'. Returns are decimals per period (0.01 = 1%), each greater than -1. Prices must be greater than 0 (at least 2 prices).",
+      "prefill": [
+        0.012,
+        -0.008,
+        0.015,
+        0.003,
+        -0.011,
+        0.009,
+        0.007,
+        -0.004,
+        0.013,
+        -0.006
+      ]
+    },
+    "seriesType": {
+      "title": "Series type",
+      "type": "string",
+      "editor": "select",
+      "enum": [
+        "returns",
+        "prices"
+      ],
+      "default": "returns",
+      "description": "'returns' = simple periodic returns as decimals; 'prices' = price or equity-curve levels, converted to simple returns.",
+      "prefill": "returns"
+    },
+    "periodsPerYear": {
+      "title": "Periods per year",
+      "type": "integer",
+      "editor": "number",
+      "default": 252,
+      "minimum": 1,
+      "maximum": 100000,
+      "description": "Number of periods in a year, used for annualising: 252 daily, 52 weekly, 12 monthly, 1 yearly. Integer 1 to 100000.",
+      "prefill": 252
+    },
+    "riskFreeRateAnnual": {
+      "title": "Annual risk-free rate",
+      "type": "number",
+      "editor": "number",
+      "default": 0,
+      "description": "Annual risk-free rate as a decimal (0.02 = 2%). Between -1 and 1. Used for Sharpe and Sortino.",
+      "prefill": 0.02
+    }
+  },
+  "required": [
+    "series"
+  ]
+}

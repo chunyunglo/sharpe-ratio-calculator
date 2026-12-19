@@ -1,0 +1,193 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "observations": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "observations",
+        "example": 3
+      },
+      "totalReturn": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "totalReturn",
+        "example": 0.08
+      },
+      "cagr": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "cagr",
+        "example": 641.089342
+      },
+      "averageReturn": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "averageReturn",
+        "example": 0.05
+      },
+      "annualizedVolatility": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "annualizedVolatility",
+        "example": 4.124318
+      },
+      "sharpeRatio": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "sharpeRatio",
+        "example": 3.05505
+      },
+      "sortinoRatio": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "sortinoRatio",
+        "example": 5.499091
+      },
+      "maxDrawdown": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "maxDrawdown",
+        "example": 0.25
+      },
+      "calmarRatio": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "calmarRatio",
+        "example": 2564.357367
+      },
+      "winRate": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "winRate",
+        "example": 0.666667
+      },
+      "payoffRatio": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "payoffRatio",
+        "example": 0.8
+      },
+      "kellyFraction": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "description": "kellyFraction",
+        "example": 0.25
+      },
+      "warnings": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "warnings",
+        "example": ""
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "observations",
+          "totalReturn",
+          "cagr",
+          "averageReturn",
+          "annualizedVolatility",
+          "sharpeRatio",
+          "sortinoRatio",
+          "maxDrawdown",
+          "calmarRatio",
+          "winRate",
+          "payoffRatio",
+          "kellyFraction",
+          "warnings"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "observations": {
+            "label": "observations"
+          },
+          "totalReturn": {
+            "label": "totalReturn"
+          },
+          "cagr": {
+            "label": "cagr"
+          },
+          "averageReturn": {
+            "label": "averageReturn"
+          },
+          "annualizedVolatility": {
+            "label": "annualizedVolatility"
+          },
+          "sharpeRatio": {
+            "label": "sharpeRatio"
+          },
+          "sortinoRatio": {
+            "label": "sortinoRatio"
+          },
+          "maxDrawdown": {
+            "label": "maxDrawdown"
+          },
+          "calmarRatio": {
+            "label": "calmarRatio"
+          },
+          "winRate": {
+            "label": "winRate"
+          },
+          "payoffRatio": {
+            "label": "payoffRatio"
+          },
+          "kellyFraction": {
+            "label": "kellyFraction"
+          },
+          "warnings": {
+            "label": "warnings"
+          }
+        }
+      }
+    }
+  }
+}
