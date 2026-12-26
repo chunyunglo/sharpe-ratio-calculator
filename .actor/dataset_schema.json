@@ -1,0 +1,137 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "observations": {
+        "description": "observations",
+        "example": 3
+      },
+      "totalReturn": {
+        "description": "totalReturn",
+        "example": 0.08
+      },
+      "cagr": {
+        "description": "cagr",
+        "example": 641.089342
+      },
+      "averageReturn": {
+        "description": "averageReturn",
+        "example": 0.05
+      },
+      "annualizedVolatility": {
+        "description": "annualizedVolatility",
+        "example": 4.124318
+      },
+      "sharpeRatio": {
+        "description": "sharpeRatio",
+        "example": 3.05505
+      },
+      "sortinoRatio": {
+        "description": "sortinoRatio",
+        "example": 5.499091
+      },
+      "maxDrawdown": {
+        "description": "maxDrawdown",
+        "example": 0.25
+      },
+      "calmarRatio": {
+        "description": "calmarRatio",
+        "example": 2564.357367
+      },
+      "winRate": {
+        "description": "winRate",
+        "example": 0.666667
+      },
+      "payoffRatio": {
+        "description": "payoffRatio",
+        "example": 0.8
+      },
+      "kellyFraction": {
+        "description": "kellyFraction",
+        "example": 0.25
+      },
+      "warnings": {
+        "description": "warnings",
+        "example": ""
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "status",
+          "observations",
+          "totalReturn",
+          "cagr",
+          "averageReturn",
+          "annualizedVolatility",
+          "sharpeRatio",
+          "sortinoRatio",
+          "maxDrawdown",
+          "calmarRatio",
+          "winRate",
+          "payoffRatio",
+          "kellyFraction",
+          "warnings"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "status": {
+            "label": "status"
+          },
+          "observations": {
+            "label": "observations"
+          },
+          "totalReturn": {
+            "label": "totalReturn"
+          },
+          "cagr": {
+            "label": "cagr"
+          },
+          "averageReturn": {
+            "label": "averageReturn"
+          },
+          "annualizedVolatility": {
+            "label": "annualizedVolatility"
+          },
+          "sharpeRatio": {
+            "label": "sharpeRatio"
+          },
+          "sortinoRatio": {
+            "label": "sortinoRatio"
+          },
+          "maxDrawdown": {
+            "label": "maxDrawdown"
+          },
+          "calmarRatio": {
+            "label": "calmarRatio"
+          },
+          "winRate": {
+            "label": "winRate"
+          },
+          "payoffRatio": {
+            "label": "payoffRatio"
+          },
+          "kellyFraction": {
+            "label": "kellyFraction"
+          },
+          "warnings": {
+            "label": "warnings"
+          }
+        }
+      }
+    }
+  }
+}
