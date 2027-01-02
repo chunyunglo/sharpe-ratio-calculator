@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Sharpe Ratio Calculator (Drawdown, Sortino, Kelly)",
+  "description": "Sharpe ratio calculator and max drawdown calculator. Paste periodic returns or prices and get Sharpe, Sortino, Calmar, CAGR, volatility, max drawdown, win rate and Kelly criterion in one call.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
